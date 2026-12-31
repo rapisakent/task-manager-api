@@ -29,7 +29,7 @@ flowchart LR
 You need Python 3.10 or newer and Git.
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/rapisakent/task-manager-api.git
 cd task-manager-api
 python -m venv .venv
 ```
